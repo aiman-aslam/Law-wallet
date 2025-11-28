@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "502513172327",
+    "project_id": "law-wallet",
+    "storage_bucket": "law-wallet.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502513172327:android:88e9f7030bfff970faf9c2",
+        "android_client_info": {
+          "package_name": "com.livewall.lawwalletfinalyearproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnz_ZbMrejZQQiM1Zn4oVjvbsIKArzc8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
